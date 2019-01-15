@@ -11,7 +11,8 @@ The eprop-joda jar adds additional type support for the joda types:
 DateTime, Instant, MutableDateTime, Seconds, Minutes, Hours, Days, Weeks, 
 Months, and Years.
 
-` object ColorPType extends EKeyType[String]('color)
+` 
+  object ColorPType extends EKeyType[String]('color)
   object LengthPType extends EKeyType[Double]('length)
   object WidthPType extends EKeyType[Double]('width)
 
